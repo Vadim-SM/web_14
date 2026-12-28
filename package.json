@@ -1,0 +1,21 @@
+{
+  "name": "exercise-catalog",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "tsc",
+    "watch": "tsc --watch",
+    "typecheck": "tsc --noEmit",
+    "checks": "tsc && node js/checks.js",
+    "api": "json-server api/db.json --port 3000",
+    "site": "sirv . --host 127.0.0.1 --port 5500 --dev --quiet"
+  },
+  "devDependencies": {
+    "json-server": "1.0.0-beta.15",
+    "sirv-cli": "3.0.1",
+    "typescript": "^7.1.2"
+  },
+  "engines": {
+    "node": ">=22.12.0"
+  }
+}
